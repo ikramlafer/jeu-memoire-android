@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fond">#12182B</color>
+    <color name="carte_dos">#1F2A4A</color>
+    <color name="carte_face">#F3F1E8</color>
+    <color name="accent">#52D6A4</color>
+    <color name="accent_chaud">#F2A93B</color>
+    <color name="texte">#E8ECF7</color>
+    <color name="texte_doux">#8B96B4</color>
+</resources>

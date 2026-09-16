@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jeu de Mémoire</string>
+    <string name="consigne">Retrouve les 8 paires en un minimum de coups.</string>
+    <string name="coups">coups</string>
+    <string name="paires">paires</string>
+    <string name="temps">temps</string>
+    <string name="nouvelle_partie">Nouvelle partie</string>
+    <string name="gagne">Gagné ! %1$d coups en %2$s.</string>
+</resources>
